@@ -1,0 +1,2 @@
+[Aulia Java Land](https://auliajavaland.com/)
+Dengan KONSEP SYARIAH dan MAN POWER yang sudah berpengalaman & teruji dalam pengerjaan proyek PROPERTI SYARIAH, AULIA JAVA LAND bisa menjadi partner developer Anda untuk memiliki PROPERTI maupun PROYEK INVESTASI yang sejalan dengan koridor syariah Islam.
